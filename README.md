@@ -1,2 +1,4 @@
 # haleema-project
-My first Github repository
+hello,I'm Haleema Falah
+I am engineering student and I am learning Github and programming.
+This is my first Github repository.
